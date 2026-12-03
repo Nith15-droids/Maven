@@ -19,7 +19,7 @@ pipeline {
 
                 git branch: 'main',
                     url: 'https://github.com/Nith15-droids/Maven.git',
-                    credentialsId: 'slack-bot-token'
+                    credentialsId: 'Github-token'
 
                 echo 'Source code downloaded successfully'
             }
