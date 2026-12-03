@@ -18,8 +18,8 @@ pipeline {
                 )
 
                 git branch: 'main',
-                    url: 'https://github.com/Naveen04jan/ven.git',
-                    credentialsId: 'Github-Token'
+                    url: 'https://github.com/Nith15-droids/Maven.git',
+                    credentialsId: 'slack-bot-token'
 
                 echo 'Source code downloaded successfully'
             }
