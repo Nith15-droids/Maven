@@ -15,7 +15,7 @@ pipeline {
                     url: 'https://github.com/Nith15-droids/Maven.git',
                     credentialsId: 'github-token'
 
-                echo 'Source code downloaded successfull'
+                echo 'Source code downloaded successfully'
             }
         }
 
